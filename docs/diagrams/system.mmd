@@ -1,0 +1,17 @@
+flowchart LR
+  V(["Volunteer or coordinator<br/>(personas P1-P5)"])
+  subgraph APP["SYSTEM BOUNDARY: the app (prototype: hard-coded data, local state)"]
+    direction LR
+    F1["F1 Show shifts<br/>and coverage status"] --> F2["F2 Sign up"] --> F3{"F3 Trained?"}
+    F3 -- yes --> F4{"F4 Free place,<br/>no overlap?"}
+    F4 -- yes --> STORE[("Local shift list<br/>(React state)")]
+    F3 -- no --> MSG["Show reason<br/>(sign-up blocked)"]
+    F4 -- no --> MSG
+    F5["F5 Release a shift"] --> STORE
+    STORE --> F9["F9 Show my shifts<br/>and next shift"]
+    STORE --> SUP["Details and support:<br/>F6 Show cat notes<br/>F7 Show vet trip details<br/>F8 Adapt text size<br/>F10 Navigate<br/>F11 Select demo user"]
+  end
+  V --> F1
+  V --> F5
+  EXT["OUTSIDE the boundary (closed boxes, not connected):<br/>Spreadsheet + WhatsApp group (replaced)<br/>Shelter, cats, carriers, vet clinics<br/>Backend / shared database (not present)"]
+  APP -.- EXT

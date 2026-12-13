@@ -1,0 +1,169 @@
+{
+  "label": "run1-before",
+  "date": "2026-12-12T21:39:50.366Z",
+  "viewport": "390x844 @2x",
+  "browser": "Chrome/159.0.8154.58",
+  "results": [
+    {
+      "id": "R1",
+      "procedure": "Open the app",
+      "expected": "13 shift cards on the first screen, ordered by date and start time",
+      "actual": "s1,s2,s3,s13,s4,s5,s6,s7,s8,s12,s9,s10,s11",
+      "result": "Pass"
+    },
+    {
+      "id": "R2",
+      "procedure": "Read the first cards",
+      "expected": "Each card shows date, 24-hour time range and text status with count",
+      "actual": "Mon 14 Dec · 07:00–10:00 Morning feeding and cleaning ◐ NEEDS 1 MORE (1/2) | Wed 16 Dec · 07:00–10:00 Morning feeding and cleaning ✖ EMPTY (0/2)",
+      "result": "Pass"
+    },
+    {
+      "id": "R3",
+      "procedure": "Read the top of the Shifts screen",
+      "expected": "Shows number of EMPTY shifts (5) and shifts needing more people (5)",
+      "actual": "Week 14–20 Dec 2026 | 5 shifts EMPTY · 5 need more people | 13 shifts in total, 3 full",
+      "result": "Pass"
+    },
+    {
+      "id": "R4",
+      "procedure": "Tap \"Needs people\"",
+      "expected": "Only not-full shifts are listed (10 cards; full shifts s2, s7, s12 hidden)",
+      "actual": "10 cards: s1,s3,s13,s4,s5,s6,s8,s9,s10,s11",
+      "result": "Pass"
+    },
+    {
+      "id": "R19",
+      "procedure": "Look at Shifts, My shifts and a detail screen",
+      "expected": "Tabs \"Shifts\" and \"My shifts\" are visible on each",
+      "actual": "true,true,true",
+      "result": "Pass"
+    },
+    {
+      "id": "R20",
+      "procedure": "Tap a shift card, then \"Back\"",
+      "expected": "Detail screen opens; Back returns to the list",
+      "actual": "detail open=true, back to list=true",
+      "result": "Pass"
+    },
+    {
+      "id": "R21",
+      "procedure": "Select demo user P2 Eetu in the header",
+      "expected": "Header shows \"Eetu (Student volunteer)\"",
+      "actual": "Eetu (Student volunteer) ▾",
+      "result": "Pass"
+    },
+    {
+      "id": "R5",
+      "procedure": "As Eetu open s5 (Wed 07:00, empty) and tap \"Sign up\"",
+      "expected": "Confirmation message shown; shift now lists Eetu",
+      "actual": "✔ You are signed up: Morning feeding and cleaning, Wed 16 Dec 07:00–10:00.",
+      "result": "Pass"
+    },
+    {
+      "id": "R10",
+      "procedure": "Look at the same shift after signing up",
+      "expected": "\"Release shift\" replaces \"Sign up\"",
+      "actual": "release button=true, sign up button=false",
+      "result": "Pass"
+    },
+    {
+      "id": "R17",
+      "procedure": "Open \"My shifts\" as Eetu",
+      "expected": "Lists only s5 (Wed 16 Dec)",
+      "actual": "1 shift(s)",
+      "result": "Pass"
+    },
+    {
+      "id": "R11",
+      "procedure": "Open s5 from My shifts, tap \"Release shift\"",
+      "expected": "Confirmation; shift EMPTY again; Sign up is back",
+      "actual": "✔ You released: Morning feeding and cleaning, Wed 16 Dec 07:00–10:00. It is open again.",
+      "result": "Pass"
+    },
+    {
+      "id": "R6",
+      "procedure": "Open s2 (FULL) as Eetu",
+      "expected": "\"Sign up\" disabled and text \"This shift is full.\"",
+      "actual": "disabled=true; ⛔ This shift is full.",
+      "result": "Pass"
+    },
+    {
+      "id": "R7",
+      "procedure": "As Nina (new volunteer) open s4 (medication round)",
+      "expected": "\"Sign up\" disabled; text names the missing medication training",
+      "actual": "disabled=true; ⛔ Requires medication training. You do not have it yet. Ask the coordinator.",
+      "result": "Pass"
+    },
+    {
+      "id": "R17b",
+      "procedure": "Open My shifts as Nina (no shifts)",
+      "expected": "Message \"You have no shifts\" and no next-shift banner",
+      "actual": "banner=false",
+      "result": "Pass"
+    },
+    {
+      "id": "R9",
+      "procedure": "As Raili (has s3 Tue 07-10) open s13 (Tue 09:30-11:30)",
+      "expected": "\"Sign up\" disabled; names the overlapping shift",
+      "actual": "disabled=true; ⛔ Overlaps with your shift \"Morning feeding and cleaning\" on Tue 15 Dec 07:00–10:00.",
+      "result": "Pass"
+    },
+    {
+      "id": "R10b",
+      "procedure": "As Raili open s3 (already signed up)",
+      "expected": "Only \"Release shift\" is offered, no \"Sign up\"",
+      "actual": "release=true, signup=false",
+      "result": "Pass"
+    },
+    {
+      "id": "R12",
+      "procedure": "As Raili open s4 detail (Pätkä, Tiikeri)",
+      "expected": "Cat names and notes shown",
+      "actual": "Cat notes | 🐱 Pätkä: Medicine at 18:00 (one tablet in wet food). Check the bowl is empty. | 🐱 Tiikeri: Allergic to chicken. Use the green-label food only.",
+      "result": "Pass"
+    },
+    {
+      "id": "R18",
+      "procedure": "Open My shifts as Raili",
+      "expected": "Banner \"Next shift\" with Tue 15 Dec 07:00–10:00",
+      "actual": "Next shift | Tue 15 Dec · 07:00–10:00 | Morning feeding and cleaning",
+      "result": "Pass"
+    },
+    {
+      "id": "R13",
+      "procedure": "As Timo (driver) open s6 (vet trip)",
+      "expected": "Shows cat, carrier, clinic, address, appointment time; Sign up enabled",
+      "actual": "Vet trip details | Cat: Pätkä | Carrier: Large blue carrier (no. 2), in the hallway cupboard | Clinic: Tassu Vet Clinic (fictional) | Address: Satamakatu 14, 70100 Kuopio | Appointment: 11:15 | Note: Bring the vaccination card from the office. | signup enabled=true",
+      "result": "Pass"
+    },
+    {
+      "id": "R13b",
+      "procedure": "As Timo open s1 (not a vet trip)",
+      "expected": "No vet trip box",
+      "actual": "vet box present=false",
+      "result": "Pass"
+    },
+    {
+      "id": "R14",
+      "procedure": "Measure computed font size of all text on Shifts, Detail and My shifts (normal text size)",
+      "expected": "Smallest text is at least 16 px",
+      "actual": "min font px: shifts 16, detail 16, mine 16",
+      "result": "Pass"
+    },
+    {
+      "id": "R15",
+      "procedure": "Measure the height of every button on the three screens",
+      "expected": "Every button is at least 48 px high",
+      "actual": "min button height px: 52 / 52 / 52",
+      "result": "Pass"
+    },
+    {
+      "id": "R16",
+      "procedure": "Tap \"Text: Normal\" to switch to Large; compare font size of the first card title",
+      "expected": "All text 1.3 times larger (18 px → 23.4 px)",
+      "actual": "ratios 1.3; min font in large mode 20.8px",
+      "result": "Pass"
+    }
+  ]
+}

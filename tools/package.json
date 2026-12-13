@@ -1,0 +1,1 @@
+{"name":"report-tools","private":true,"type":"module","dependencies":{"markdown-it":"^14.0.0","mermaid":"^11.0.0","pdfjs-dist":"^6.5.438","puppeteer-core":"^24.0.0"}}

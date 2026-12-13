@@ -1,0 +1,30 @@
+
+> cat-shelter-shifts@1.0.0 test
+> node --test tests/*.test.ts
+
+(node:26228) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/khale/Desktop/CatShelterShifts/tests/logic.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to C:\Users\khale\Desktop\CatShelterShifts\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ R1 shifts are sorted by date and start time (10.1344ms)
+✔ R2 dates and 24-hour times are formatted; status is text (1.1832ms)
+✔ R3 coverage summary counts empty / open / full shifts (0.2005ms)
+✔ R4 "needs people" filter lists only shifts that are not full (0.1704ms)
+✔ R5 eligible user can sign up, and the shift gets the user (0.4046ms)
+✔ R6 full shift cannot be taken (0.1342ms)
+✔ R7 untrained user cannot take a medication shift; trained user can (0.2464ms)
+✔ R9 overlapping shift is blocked and the clashing shift is named (0.1571ms)
+✔ R10 a user who is already signed up cannot sign up twice (0.1183ms)
+✔ R11 release removes the user and the shift becomes open again (0.2825ms)
+✔ R12/R13 data: cat notes and vet trip fields exist (0.1127ms)
+✔ R17 my shifts lists only own shifts in date order (0.1682ms)
+✔ R18 next shift is the earliest one after the prototype time (0.1395ms)
+✔ R8 qualification label is needed exactly when the user lacks the required qualification (0.0853ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 168.5582

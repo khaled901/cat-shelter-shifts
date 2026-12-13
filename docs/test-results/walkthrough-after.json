@@ -1,0 +1,94 @@
+{
+  "label": "after",
+  "date": "2026-12-12T21:41:54.580Z",
+  "note": "Simulated walkthroughs on Expo web, no real users",
+  "out": [
+    {
+      "persona": "P1 Maria (Coordinator)",
+      "goal": "See which shifts have nobody or too few people, and see when someone releases a shift, without phoning around",
+      "steps": [
+        "Select demo user P1",
+        "See: summary: 5 shifts EMPTY · 5 need more people",
+        "Tap: filter \"Needs people\"",
+        "See: 10 shifts need people (empty ones are marked EMPTY)",
+        "Tap: as Raili: My shifts",
+        "Tap: as Raili: open her Tuesday shift",
+        "Tap: as Raili: Release shift",
+        "Tap: as Maria: Shifts",
+        "See: summary after release: 6 shifts EMPTY · 4 need more people"
+      ],
+      "taps": 5,
+      "achieved": true,
+      "issue": "The coordinator sees the released shift only because all demo users share one local state; real sharing needs a backend (out of scope)."
+    },
+    {
+      "persona": "P2 Eetu (Student)",
+      "goal": "Find an empty morning shift that fits this week and take it",
+      "steps": [
+        "Select demo user P2",
+        "Tap: filter \"Needs people\"",
+        "See: 10 cards after filter",
+        "Tap: open Wed 16 Dec morning shift (EMPTY)",
+        "Tap: Sign up",
+        "See: ✔ You are signed up: Morning feeding and cleaning, Wed 16 Dec 07:00–10:00.",
+        "Tap: Back",
+        "See: after Back the list shows 10 cards (filter kept: true)",
+        "Tap: My shifts",
+        "See: My shifts shows 1 shift"
+      ],
+      "taps": 5,
+      "achieved": true,
+      "issue": "none",
+      "filterKept": true
+    },
+    {
+      "persona": "P3 Raili (Retired)",
+      "goal": "Check Tuesday morning shift and the cat notes at large text size",
+      "steps": [
+        "Tap: Text: Large",
+        "Tap: My shifts",
+        "See: banner: Next shift | Tue 15 Dec · 07:00–10:00 | Morning feeding and cleaning",
+        "Tap: open the Tuesday shift",
+        "See: cat notes: Cat notes | 🐱 Miro: Bites when picked up. Do not lift him; let him come to you. | 🐱 Nuppu: Shy. Feed her in the quiet room, door closed.",
+        "See: at Large text the first content (Back button) starts 170px from the top of an 844px screen"
+      ],
+      "taps": 3,
+      "achieved": true,
+      "issue": "At Large text the blue header takes 170px (20%) of the screen height before any content."
+    },
+    {
+      "persona": "P4 Timo (Driver)",
+      "goal": "Know which cat, which carrier, which clinic for the vet trip",
+      "steps": [
+        "Select demo user P4",
+        "Tap: My shifts",
+        "Tap: open Fri 18 Dec vet trip (his shift)",
+        "See: vet box: Vet trip details | Cat: Miro | Carrier: Small grey carrier with a top opening (no. 5) | Clinic: Tassu Vet Clinic (fictional) | Address: Satamakatu 14, 70100 Kuopio | Appointment: 09:45 | Note: Miro bites when picked up: close the carrier door before lifting.",
+        "Tap: Shifts",
+        "See: list card of the medication round already says: ⛔ Not available: requires medication training",
+        "Tap: try the medication round anyway",
+        "See: blocked: ⛔ Requires medication training. You do not have it yet. Ask the coordinator."
+      ],
+      "taps": 4,
+      "achieved": true,
+      "issue": "none"
+    },
+    {
+      "persona": "P5 Nina (New volunteer)",
+      "goal": "Sign up for a shift she is allowed to do, and avoid restricted tasks",
+      "steps": [
+        "Select demo user P5",
+        "See: restricted shifts marked on the list cards: 4",
+        "See: list card of Tue 15 Dec evening medication round says: ⛔ Not available: requires medication training; she skips it",
+        "Tap: open Wed 16 Dec morning shift",
+        "Tap: Sign up",
+        "See: ✔ You are signed up: Morning feeding and cleaning, Wed 16 Dec 07:00–10:00."
+      ],
+      "taps": 2,
+      "achieved": true,
+      "issue": "none",
+      "restrictedMarked": 4,
+      "wastedTaps": 0
+    }
+  ]
+}

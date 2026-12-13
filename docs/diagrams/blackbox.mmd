@@ -1,0 +1,5 @@
+flowchart LR
+  IN["<b>Inputs</b><br/>Volunteer's taps (sign up, release)<br/>Volunteer's qualifications<br/>Weekly shift list (hard-coded)<br/>Cat notes and vet trip data (hard-coded)"]
+  BOX["<b>BLACK BOX</b><br/>Cat Shelter Shifts app"]
+  OUT["<b>Outputs</b><br/>Shifts with a clear status (EMPTY / FULL)<br/>Shifts taken only by trained volunteers, no double booking<br/>Cat notes and vet trip details at the shift<br/>Confirmation messages"]
+  IN --> BOX --> OUT
